@@ -1,5 +1,5 @@
 # Nithish Kumar Bathuru — AI & Machine Learning Portfolio
-
+my portfolio link - https://roaring-madeleine-cd8736.netlify.app
 A responsive React and Vite portfolio featuring education, skills, projects, internships, certifications, and contact information.
 
 ## Requirements
