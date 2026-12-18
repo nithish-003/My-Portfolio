@@ -1,0 +1,142 @@
+.resume-section {
+  position: relative;
+  isolation: isolate;
+  display: grid;
+  min-height: 65vh;
+  min-height: 65svh;
+  align-items: center;
+  overflow: hidden;
+  padding: 7rem clamp(1.25rem, 5vw, 5rem);
+  background:
+    radial-gradient(ellipse at 50% 50%, rgba(91, 61, 153, 0.16), transparent 44%),
+    linear-gradient(145deg, #090a12 0%, #0b0b14 52%, #090b13 100%);
+  scroll-margin-top: 5.5rem;
+}
+
+.resume-container {
+  width: min(100%, 58rem);
+  margin: 0 auto;
+}
+
+.resume-card {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: clamp(2rem, 6vw, 4rem) clamp(1.25rem, 5vw, 3rem);
+  border: 1px solid rgba(175, 163, 218, 0.17);
+  border-radius: 1.4rem;
+  background:
+    radial-gradient(ellipse at 50% 0%, rgba(105, 76, 174, 0.15), transparent 48%),
+    linear-gradient(145deg, rgba(24, 23, 39, 0.86), rgba(13, 16, 27, 0.92));
+  box-shadow: 0 1.5rem 3.5rem rgba(0, 0, 0, 0.25);
+  text-align: center;
+  backdrop-filter: blur(1rem);
+}
+
+.resume-card-icon {
+  display: grid;
+  width: 3.5rem;
+  height: 3.5rem;
+  place-items: center;
+  border: 1px solid rgba(168, 126, 255, 0.3);
+  border-radius: 1rem;
+  background: linear-gradient(135deg, rgba(147, 75, 221, 0.22), rgba(66, 122, 232, 0.18));
+  color: #d7beff;
+}
+
+.resume-eyebrow {
+  margin: 1.35rem 0 0.7rem;
+  color: #c2a0ff;
+  font-size: 0.72rem;
+  font-weight: 700;
+  letter-spacing: 0.17em;
+}
+
+.resume-card h2 {
+  margin: 0;
+  color: #f4f2fb;
+  font-size: clamp(2.25rem, 4.4vw, 3.65rem);
+  font-weight: 700;
+  letter-spacing: -0.06em;
+  line-height: 1.08;
+}
+
+.resume-description {
+  max-width: 34rem;
+  margin: 1rem 0 0;
+  color: #aaa8b8;
+  font-size: 0.96rem;
+  line-height: 1.7;
+}
+
+.resume-actions {
+  display: flex;
+  width: min(100%, 28rem);
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 0.8rem;
+  margin-top: 1.8rem;
+}
+
+.resume-action {
+  display: inline-flex;
+  min-width: 12rem;
+  min-height: 3.1rem;
+  flex: 1 1 12rem;
+  align-items: center;
+  justify-content: center;
+  gap: 0.6rem;
+  padding: 0.65rem 1rem;
+  border: 1px solid transparent;
+  border-radius: 0.8rem;
+  color: #fff;
+  font-size: 0.88rem;
+  font-weight: 650;
+  text-decoration: none;
+  transition:
+    border-color 180ms ease,
+    box-shadow 180ms ease,
+    background 180ms ease;
+}
+
+.resume-action--primary {
+  border-color: rgba(194, 161, 255, 0.4);
+  background: linear-gradient(110deg, #8b43dc, #456ff0);
+  box-shadow: 0 0.35rem 1.3rem rgba(101, 69, 213, 0.25);
+}
+
+.resume-action--primary:hover {
+  box-shadow: 0 0.45rem 1.55rem rgba(118, 79, 231, 0.42);
+}
+
+.resume-action--secondary {
+  border-color: rgba(182, 170, 221, 0.25);
+  background: rgba(255, 255, 255, 0.035);
+  color: #e8e4f2;
+}
+
+.resume-action--secondary:hover {
+  border-color: rgba(174, 139, 255, 0.5);
+  background: rgba(139, 92, 246, 0.1);
+}
+
+.resume-action:focus-visible {
+  outline: 2px solid #d5bcff;
+  outline-offset: 3px;
+}
+
+@media (max-width: 480px) {
+  .resume-section {
+    min-height: auto;
+    padding-top: 5.5rem;
+    padding-bottom: 5.5rem;
+  }
+
+  .resume-actions {
+    width: 100%;
+  }
+
+  .resume-action {
+    flex-basis: 100%;
+  }
+}
